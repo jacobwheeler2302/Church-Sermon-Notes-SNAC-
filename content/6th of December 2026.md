@@ -2,6 +2,8 @@
 tags:
   - Church-Sermons
 ---
+**Sermon:** https://open.spotify.com/episode/00Kck5gR1UF9zy11ErzuyV?si=ltGDS5UCQNeHsg0NciGrNA&utm_source=copy-link
+
 **John 1:1-5**
 
 *Famous First Lines*

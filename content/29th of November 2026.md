@@ -3,6 +3,8 @@ tags:
   - Church-Sermons
 ---
 
+**Sermon:** https://open.spotify.com/episode/3bpq8QXZBjju2M0NpVmy54?si=Xv1eGkMOSwiAJdhw4qaXNg&utm_source=copy-link
+
 **1 Corinthians 4:6-13**
 
 - Church was fixated on what was “cool” or exciting” 
@@ -15,6 +17,7 @@ tags:
 - Paul does this not to be mean, but to bring the Corinthians back to the Cross/God
 
  *Don’t Go Beyond What is Written, Check Our Pride (v6-7)*
+ 
 - All that Paul says and does, they stick with Gods word, they do not go beyond Gods word
 - If put ourselves ABOVE Gods word, we will become proud, but if we put ourselves below it we can learn
 - Never close our bibles, bibles > people or traditions
@@ -27,6 +30,7 @@ tags:
 - Care only about what the Bible says, not about Pastor X or Teacher Y
 
 *Don’t Get the Time Wrong, Check our Expectations (v8-13)*
+
 - The Corinthians thought they rocked as Christians, they were not
 - They were living life as if Jesus had already come back - they have the time wrong
 - Paul is saying that their Christian life is not the same as his
