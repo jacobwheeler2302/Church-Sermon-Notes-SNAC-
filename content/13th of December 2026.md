@@ -2,6 +2,8 @@
 tags:
   - Church-Sermons
 ---
+**Sermon:** https://open.spotify.com/episode/7pd3DLuFZdcQef3Nd5x6Xd?si=jXr6i3swROy3pnS36Tkd7A&utm_source=copy-link
+
 **John 1:6-13**
 
 - We know that God is there, but why doesn’t he prove it?
